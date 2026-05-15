@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="zxx">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+        <!-- Links Of CSS File -->
+        <link rel="stylesheet" href="assets/css/sidebar-menu.css">
+        <link rel="stylesheet" href="assets/css/simplebar.css">
+        <link rel="stylesheet" href="assets/css/apexcharts.css">
+        <link rel="stylesheet" href="assets/css/prism.css">
+        <link rel="stylesheet" href="assets/css/rangeslider.css">
+        <link rel="stylesheet" href="assets/css/quill.snow.css">
+        <link rel="stylesheet" href="assets/css/google-icon.css">
+        <link rel="stylesheet" href="assets/css/remixicon.css">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <link rel="stylesheet" href="assets/css/fullcalendar.main.css">
+        <link rel="stylesheet" href="assets/css/jsvectormap.min.css">
+        <link rel="stylesheet" href="assets/css/lightpick.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        
+        <!-- Favicon -->
+        <link rel="icon" type="image/png" href="assets/images/favicon.png">
+        <!-- Title -->
+        <title>Sifututor CRM</title>
+    </head>
+    <body class="boxed-size">
+        <!-- Start Sidebar Area -->
+        <div class="sidebar-area" id="sidebar-area">
+            <div class="logo position-relative">
+                <a href="index.html" class="d-block text-decoration-none position-relative">
+                    <img class="logo-icon" src="assets/images/logo-icon.png" alt="logo-icon">
+                    <!-- <span class="logo-text fw-bold text-dark">Sifututor</span> -->
+                    <img class="logo-text fw-bold text-dark" src="assets/images/logo.png" alt="logo-icon">
+                </a>
+                <button class="sidebar-burger-menu bg-transparent p-0 border-0 opacity-0 z-n1 position-absolute top-50 end-0 translate-middle-y" id="sidebar-burger-menu">
+                    <i data-feather="x"></i>
+                </button>
+            </div>
+
+            <aside id="layout-menu" class="layout-menu menu-vertical menu active" data-simplebar>
+                <ul class="menu-inner">
+                    <!-- MAIN Section -->
+                    <li class="menu-title small text-uppercase">
+                        <span class="menu-title-text">MAIN</span>
+                    </li>
+                    <li class="menu-item open">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">dashboard</span>
+                            <span class="title">Dashboard</span>
+                        </a>
+                    </li>
+
+                    <!-- CRM Section (Flattened) -->
+                    <li class="menu-title small text-uppercase">
+                        <span class="menu-title-text">CRM</span>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">school</span>
+                            <span class="title">Tutor Management</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Tutor Prospects
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Tutor Profiles
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Notifications
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">support_agent</span>
+                            <span class="title">CES</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Lead Management
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Tasks & Reminders
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    WhatsApp Campaigns
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    CES Dashboard
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">admin_panel_settings</span>
+                            <span class="title">CEAS</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Tutor Filtering
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Tutor Matching
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Complaint Tracker
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Notifications
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">people</span>
+                            <span class="title">Customer Retention</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Customer List
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Complaint Management
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    WhatsApp Engagement
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">supervisor_account</span>
+                            <span class="title">Manager Panel</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Team Performance
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Task Overview
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Reports
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">settings</span>
+                            <span class="title">CRM Settings</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Role Management
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Lead Distribution
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    WhatsApp Integration
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Data Management
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- APPS Section -->
+                    <li class="menu-title small text-uppercase">
+                        <span class="menu-title-text">APPS</span>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">format_list_bulleted</span>
+                            <span class="title">To Do List</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">date_range</span>
+                            <span class="title">Calendar</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">contact_page</span>
+                            <span class="title">Contacts</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">chat</span>
+                            <span class="title">Chat</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">notifications</span>
+                            <span class="title">Notifications</span>
+                        </a>
+                    </li>
+
+                    <!-- SETTINGS Section -->
+                    <li class="menu-title small text-uppercase">
+                        <span class="menu-title-text">SETTINGS</span>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">account_circle</span>
+                            <span class="title">My Profile</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link menu-toggle active">
+                            <span class="material-symbols-outlined menu-icon">settings</span>
+                            <span class="title">Settings</span>
+                        </a>
+                        <ul class="menu-sub">
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Account Settings
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Change Password
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Privacy Policy
+                                </a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="javascript:void(0);" class="menu-link">
+                                    Terms & Conditions
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="javascript:void(0);" class="menu-link">
+                            <span class="material-symbols-outlined menu-icon">logout</span>
+                            <span class="title">Logout</span>
+                        </a>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+        <!-- End Sidebar Area -->
+
+        <!-- Start Main Content Area -->
+        <div class="container-fluid">
+            <div class="main-content d-flex flex-column">
+                <!-- Start Header Area -->
+                <header class="header-area bg-white mb-4 rounded-bottom-15" id="header-area">
+                    <div class="row align-items-center">
+                        <div class="col-lg-4 col-sm-6">
+                            <div class="left-header-content">
+                                <ul class="d-flex align-items-center ps-0 mb-0 list-unstyled justify-content-center justify-content-sm-start">
+                                    <li>
+                                        <button class="header-burger-menu bg-transparent p-0 border-0" id="header-burger-menu">
+                                            <span class="material-symbols-outlined">menu</span>
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <form class="src-form position-relative">
+                                            <input type="text" class="form-control" placeholder="Search here.....">
+                                            <button type="submit" class="src-btn position-absolute top-50 end-0 translate-middle-y bg-transparent p-0 border-0">
+                                                <span class="material-symbols-outlined">search</span>
+                                            </button>
+                                        </form>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-8 col-sm-6">
+                            <div class="right-header-content mt-2 mt-sm-0">
+                                <ul class="d-flex align-items-center justify-content-center justify-content-sm-end ps-0 mb-0 list-unstyled">
+                                    <li class="header-right-item">
+                                        <button class="fullscreen-btn bg-transparent p-0 border-0" id="fullscreen-button">
+                                            <i class="material-symbols-outlined text-body">fullscreen</i>
+                                        </button>
+                                    </li>
+                                    <li class="header-right-item">
+                                        <div class="dropdown notifications noti">
+                                            <button class="btn btn-secondary border-0 p-0 position-relative badge" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                <span class="material-symbols-outlined">notifications</span>
+                                            </button>
+                                            <div class="dropdown-menu dropdown-lg p-0 border-0 p-0 dropdown-menu-end">
+                                                <div class="d-flex justify-content-between align-items-center title">
+                                                    <span class="fw-semibold fs-15 text-secondary">Notifications <span class="fw-normal text-body fs-14">(02)</span></span>
+                                                    <button class="p-0 m-0 bg-transparent border-0 fs-14 text-primary">Clear All</button>
+                                                </div> 
+
+                                                <div class="max-h-217" data-simplebar>
+                                                    <div class="notification-menu">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-primary">sms</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>New lead <span class="fw-semibold">#LEAD-1240</span> assigned to CES team</p>
+                                                                    <span class="fs-13">2 hrs ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="notification-menu unseen">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-info">person</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>Tutor prospect <span class="fw-semibold">Nur Aisyah</span> submitted profile for review</p>
+                                                                    <span class="fs-13">3 hrs ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="notification-menu">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-success">mark_email_unread</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>Customer complaint <span class="fw-semibold">#COMP-456</span> resolved by TR team</p>
+                                                                    <span class="fs-13">1 day ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="notification-menu">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-primary">sms</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>WhatsApp campaign <span class="fw-semibold">Trial Session Reminder</span> achieved 90% open rate</p>
+                                                                    <span class="fs-13">2 hrs ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="notification-menu unseen">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-info">person</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>New customer <span class="fw-semibold">Chong Wei Lun</span> registered for tutoring</p>
+                                                                    <span class="fs-13">3 hrs ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="notification-menu">
+                                                        <a href="notification.html" class="dropdown-item">
+                                                            <div class="d-flex align-items-center">
+                                                                <div class="flex-shrink-0">
+                                                                    <i class="material-symbols-outlined text-success">mark_email_unread</i>
+                                                                </div>
+                                                                <div class="flex-grow-1 ms-3">
+                                                                    <p>Tutor <span class="fw-semibold">Ahmad Faiz</span> successfully matched with student</p>
+                                                                    <span class="fs-13">1 day ago</span>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                </div>
+
+                                                <a href="#" class="dropdown-item text-center text-primary d-block view-all fw-medium rounded-bottom-3">
+                                                    <span>See All Notifications </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="header-right-item">
+                                        <div class="dropdown admin-profile">
+                                            <div class="d-xxl-flex align-items-center bg-transparent border-0 text-start p-0 cursor dropdown-toggle" data-bs-toggle="dropdown">
+                                                <div class="flex-shrink-0">
+                                                    <img class="rounded-circle wh-40 administrator" src="assets/images/administrator.jpg" alt="admin">
+                                                </div>
+                                                <div class="flex-grow-1 ms-2">
+                                                    <div class="d-flex align-items-center justify-content-between">
+                                                        <div class="d-none d-xxl-block">
+                                                            <div class="d-flex align-content-center">
+                                                                <h3>Sifu Admin</h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+    
+                                            <div class="dropdown-menu border-0 bg-white dropdown-menu-end">
+                                                <div class="d-flex align-items-center info">
+                                                    <div class="flex-shrink-0">
+                                                        <img class="rounded-circle wh-30 administrator" src="assets/images/administrator.jpg" alt="admin">
+                                                    </div>
+                                                    <div class="flex-grow-1 ms-2">
+                                                        <h3 class="fw-medium">Sifu Admin</h3>
+                                                        <span class="fs-12">Head of Department</span>
+                                                    </div>
+                                                </div>
+                                                <ul class="admin-link ps-0 mb-0 list-unstyled">
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">account_circle</i>
+                                                            <span class="ms-2">My Profile</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">chat</i>
+                                                            <span class="ms-2">Messages</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">format_list_bulleted </i>
+                                                            <span class="ms-2">My Task</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">credit_card </i>
+                                                            <span class="ms-2">Billing</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                                <ul class="admin-link ps-0 mb-0 list-unstyled">
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">settings </i>
+                                                            <span class="ms-2">Settings</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">support</i>
+                                                            <span class="ms-2">Support</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">lock</i>
+                                                            <span class="ms-2">Lock Screen</span>
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a class="dropdown-item admin-item-link d-flex align-items-center text-body" href="#">
+                                                            <i class="material-symbols-outlined">logout</i>
+                                                            <span class="ms-2">Logout</span>
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <!-- End Header Area -->
+
+                <div class="main-content-container overflow-hidden">
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+                        <h3 class="mb-0">Project List</h3>
+
+                        <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                            <ol class="breadcrumb align-items-center mb-0 lh-1">
+                                <li class="breadcrumb-item">
+                                    <a href="#" class="d-flex align-items-center text-decoration-none">
+                                        <i class="ri-home-4-line fs-18 text-primary me-1"></i>
+                                        <span class="text-secondary fw-medium hover">Dashboard</span>
+                                    </a>
+                                </li>
+                                <li class="breadcrumb-item active" aria-current="page">
+                                    <span class="fw-medium">Tutor Management</span>
+                                </li>
+                                <li class="breadcrumb-item active" aria-current="page">
+                                    <span class="fw-medium">Tutors List</span>
+                                </li>
+                            </ol>
+                        </nav>
+                    </div>
+
+                    <div class="card bg-white border-0 rounded-3 mb-4">
+                        <div class="card-body p-0">
+                            <div class="p-4">
+                                <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                                    <h3 class="mb-0">All Tutors</h3>
+                                    <select class="form-select month-select form-control p-0 h-auto border-0 w-90" style="background-position: right 0 center;" aria-label="Default select example">
+                                        <option selected>This Week</option>
+                                        <option value="1">This Month</option>
+                                        <option value="2">This Year</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="default-table-area style-two all-projects">
+                                <div class="table-responsive">
+                                    <div class="table-responsive">
+                                        <table class="table align-middle">
+                                            <thead>
+                                                <tr>
+                                                    <th scope="col">Tutor ID</th>
+                                                    <th scope="col">Tutor Name</th>
+                                                    <th scope="col">Students</th>
+                                                    <th scope="col">Subjects Taught</th>
+                                                    <th scope="col">Hourly Rate</th>
+                                                    <th scope="col">Start Date</th>
+                                                    <th scope="col">End Date</th>
+                                                    <th scope="col">Status</th>
+                                                    <th scope="col">Action</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr>
+                                                    <td class="text-body">#TUT-854</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Ahmad Faiz Bin Zainal</a>
+                                                    </td>
+                                                    <td>Nur Aisyah Binti Rosli</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Mathematics</li>
+                                                            <li>Physics</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 30.00</td>
+                                                    <td class="text-body">25 Mar 2025</td>
+                                                    <td class="text-body">25 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-success bg-opacity-10 text-success p-2 fs-12 fw-normal">Active</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-855</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Siti Aminah Binti Hassan</a>
+                                                    </td>
+                                                    <td>Chong Wei Lun</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Chemistry</li>
+                                                            <li>Biology</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 28.00</td>
+                                                    <td class="text-body">20 Mar 2025</td>
+                                                    <td class="text-body">20 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-danger bg-opacity-10 text-danger p-2 fs-12 fw-normal">In Review</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-856</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Tan Wei Jie</a>
+                                                    </td>
+                                                    <td>Kumar A/L Rajendran</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Physics</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 35.00</td>
+                                                    <td class="text-body">15 Mar 2025</td>
+                                                    <td class="text-body">15 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-primary-div bg-opacity-10 text-primary-div p-2 fs-12 fw-normal">Pending</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-857</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Nur Hidayah Binti Rosli</a>
+                                                    </td>
+                                                    <td>Lim Jia Wei</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>English</li>
+                                                            <li>Bahasa Melayu</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 30.00</td>
+                                                    <td class="text-body">10 Mar 2025</td>
+                                                    <td class="text-body">10 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-danger bg-opacity-10 text-danger p-2 fs-12 fw-normal">In Review</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-858</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Lim Jia Wei</a>
+                                                    </td>
+                                                    <td>Ahmad Faiz Bin Zainal</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Programming</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 40.00</td>
+                                                    <td class="text-body">05 Mar 2025</td>
+                                                    <td class="text-body">05 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-success bg-opacity-10 text-success p-2 fs-12 fw-normal">Active</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-849</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Siti Nurhaliza Binti Ahmad</a>
+                                                    </td>
+                                                    <td>Tan Wei Jie</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Chemistry</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 28.00</td>
+                                                    <td class="text-body">25 Mar 2025</td>
+                                                    <td class="text-body">25 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-success bg-opacity-10 text-success p-2 fs-12 fw-normal">Active</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-848</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Chong Wei Lun</a>
+                                                    </td>
+                                                    <td>Nur Hidayah Binti Rosli</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Physics</li>
+                                                            <li>Mathematics</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 35.00</td>
+                                                    <td class="text-body">20 Mar 2025</td>
+                                                    <td class="text-body">20 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-danger bg-opacity-10 text-danger p-2 fs-12 fw-normal">In Review</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-847</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Kumar A/L Rajendran</a>
+                                                    </td>
+                                                    <td>Siti Aminah Binti Hassan</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Programming</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 40.00</td>
+                                                    <td class="text-body">15 Mar 2025</td>
+                                                    <td class="text-body">15 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-primary-div bg-opacity-10 text-primary-div p-2 fs-12 fw-normal">Pending</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-846</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Muhammad Azlan Bin Ismail</a>
+                                                    </td>
+                                                    <td>Chong Wei Lun</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>Mathematics</li>
+                                                            <li>Bahasa Melayu</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 25.00</td>
+                                                    <td class="text-body">10 Mar 2025</td>
+                                                    <td class="text-body">10 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-danger bg-opacity-10 text-danger p-2 fs-12 fw-normal">In Review</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td class="text-body">#TUT-845</td>
+                                                    <td>
+                                                        <a href="javascript:void(0);">Zainab Binti Abdullah</a>
+                                                    </td>
+                                                    <td>Lim Jia Wei</td>
+                                                    <td>
+                                                        <ul class="ps-0 mb-0 list-unstyled">
+                                                            <li>English</li>
+                                                        </ul>
+                                                    </td>
+                                                    <td class="text-body">MYR 30.00</td>
+                                                    <td class="text-body">05 Mar 2025</td>
+                                                    <td class="text-body">05 Jun 2025</td>
+                                                    <td>
+                                                        <span class="badge bg-success bg-opacity-10 text-success p-2 fs-12 fw-normal">Active</span>
+                                                    </td>
+                                                    <td>
+                                                        <div class="d-flex align-items-center gap-1">
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-primary">visibility</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-body">edit</i>
+                                                            </button>
+                                                            <button class="ps-0 border-0 bg-transparent lh-1 position-relative top-2">
+                                                                <i class="material-symbols-outlined fs-16 text-danger">delete</i>
+                                                            </button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+    
+                                <div class="p-4 pt-lg-4">
+                                    <div class="d-flex justify-content-center justify-content-sm-between align-items-center text-center flex-wrap gap-2 showing-wrap">
+                                        <span class="fs-12 fw-medium">Showing 10 of 30 Results</span>
+        
+                                        <nav aria-label="Page navigation example">
+                                            <ul class="pagination mb-0 justify-content-center">
+                                                <li class="page-item">
+                                                    <a class="page-link icon" href="project-list.html" aria-label="Previous">
+                                                        <i class="material-symbols-outlined">keyboard_arrow_left</i>
+                                                    </a>
+                                                </li>
+                                                <li class="page-item"><a class="page-link active" href="project-list.html">1</a></li>
+                                                <li class="page-item"><a class="page-link" href="project-list.html">2</a></li>
+                                                <li class="page-item"><a class="page-link" href="project-list.html">3</a></li>
+                                                <li class="page-item"><a class="page-link" href="project-list.html">4</a></li>
+                                                <li class="page-item">
+                                                    <a class="page-link icon" href="project-list.html" aria-label="Next">
+                                                        <i class="material-symbols-outlined">keyboard_arrow_right</i>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex-grow-1"></div>
+
+                <!-- Start Footer Area -->
+                <footer class="footer-area bg-white text-center rounded-top-7">
+                    <p class="fs-14">© 2017 – 2025 Sifu Edu Learning Sdn Bhd. All rights reserved.</p>
+                </footer>
+                <!-- End Footer Area -->
+            </div>
+        </div>
+        <!-- Start Main Content Area -->
+
+        <!-- Start Create From Area -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+            <div class="offcanvas-header border-bottom p-4">
+                <h5 class="offcanvas-title fs-18 mb-0" id="offcanvasRightLabel">Add New Card</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body p-4">
+                <form>
+                    <div class="form-group mb-4">
+                        <label class="label">Project Name</label>
+                        <input type="text" class="form-control text-dark" placeholder="Project Name">
+                    </div>
+                    <div class="form-group mb-4">
+                        <label class="label">Select User</label>
+                        <select class="form-select form-control text-dark" aria-label="Default select example">
+                            <option selected>Alex</option>
+                            <option value="1">Staven</option>
+                            <option value="2">Juhon</option>
+                        </select>
+                    </div>
+                    <div class="form-group mb-4">
+                        <label class="label">User Image</label>
+                        <input type="file" class="file form-control">
+                    </div>
+                    <div class="form-group mb-4">
+                        <label class="label">Deadline</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="form-group mb-4">
+                        <label class="label">User Image</label>
+                        <textarea class="form-control" rows="3" placeholder="Description"></textarea>
+                    </div>
+                    
+                    <div class="form-group d-flex gap-3">
+                        <button class="btn btn-primary text-white fw-semibold py-2 px-2 px-sm-3">
+                            <span class="py-sm-1 d-block">
+                                <i class="ri-add-line text-white"></i>
+                                <span>Create Card</span>
+                            </span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <!-- End Create From Area -->
+
+        <!-- Start Theme Setting Area -->
+        <div class="offcanvas offcanvas-end bg-white" data-bs-scroll="true" data-bs-backdrop="true" tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel" style="box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;">
+            <div class="offcanvas-header bg-primary py-3 px-4">
+                <h5 class="offcanvas-title fs-18 text-white" id="offcanvasScrollingLabel">Theme Settings</h5>
+                <button type="button" class="btn-close text-white" data-bs-dismiss="offcanvas" aria-label="Close" style="filter: invert(1); opacity: 1;"></button>
+            </div>
+            <div class="offcanvas-body p-4">
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">RTL / LTR</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-rtl-mode" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">LTR</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box for-rtl">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">RTL</span>
+                            </div>
+                        </div>
+                        <label id="switch" class="switch-for-rtl">
+                            <input type="checkbox" class="position-absolute top-0 bottom-0 start-0 end-0 opacity-0 cursor" onchange="toggleTheme()" id="slider">
+                            <span class="sliders round"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Container Style Fluid / Boxed</h4>
+                    <button class="boxed-style settings-btn fluid-boxed-btn" id="boxed-style">
+                        Click To <span class="fluid">Fluid</span> <span class="boxed">Boxed</span>
+                    </button>
+                </div> -->
+
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Only Sidebar Light / Dark</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-sidebar-dark" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Light</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Dark</span>
+                            </div>
+                        </div>
+                        <button class="sidebar-light-dark settings-btn" id="sidebar-light-dark"></button>
+                    </div>
+                </div>
+
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Only Header Light / Dark</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-header-dark" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Light</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Dark</span>
+                            </div>
+                        </div>
+                        <button class="header-light-dark settings-btn" id="header-light-dark"></button>
+                    </div>
+                </div>
+
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Only Footer Light / Dark</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-footer-dark" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Light</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Dark</span>
+                            </div>
+                        </div>
+                        <button class="footer-light-dark settings-btn" id="footer-light-dark"></button>
+                    </div>
+                </div>
+
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Card Style Radius / Square</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-card-radius" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Radius</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box rounded-0">
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span class="rounded-0"></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Square</span>
+                            </div>
+                        </div>
+                        <button class="card-radius-square settings-btn" id="card-radius-square"></button>
+                    </div>
+                </div>
+
+                <div class="mb-4 pb-2">
+                    <h4 class="fs-15 fw-semibold border-bottom pb-2 mb-3">Card Style BG White / Gray</h4>
+
+                    <div class="d-flex align-items-center position-relative settings-box-wrap for-card-bg-gray" style="gap: 25px;">
+                        <div class="cursor position-relative active-wrap2">
+                            <div class="settings-box bg-light-40">
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                                <span class="rounded-3 bg-white"></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">White</span>
+                            </div>
+                        </div>
+                        <div class="cursor position-relative active-wrap1">
+                            <div class="settings-box">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                                <span class="rounded-3"></span>
+                            </div>
+                            <div class="d-flex align-items-center" style="gap: 5px; margin-top: 10px;">
+                                <i class="ri-checkbox-circle-fill position-relative top-1 fs-18 text-primary opacity-1"></i>
+                                <i class="ri-checkbox-blank-circle-line position-relative fs-18 text-light-40 position-absolute start-0 bottom-0 opacity-0"></i>
+                                <span class="fw-semibold">Gray</span>
+                            </div>
+                        </div>
+                        <button class="card-bg settings-btn" id="card-bg"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Theme Setting Area -->
+     
+        <!-- Link Of JS File -->
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/sidebar-menu.js"></script>
+        <script src="assets/js/dragdrop.js"></script>
+        <script src="assets/js/rangeslider.min.js"></script>
+        <script src="assets/js/quill.min.js"></script>
+        <script src="assets/js/data-table.js"></script>
+        <script src="assets/js/prism.js"></script>
+        <script src="assets/js/clipboard.min.js"></script>
+        <script src="assets/js/feather.min.js"></script>
+        <script src="assets/js/simplebar.min.js"></script>
+        <script src="assets/js/apexcharts.min.js"></script>
+        <script src="assets/js/echarts.min.js"></script>
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/fullcalendar.main.js"></script>
+        <script src="assets/js/jsvectormap.min.js"></script>
+        <script src="assets/js/world-merc.js"></script>
+        <script src="assets/js/moment.min.js"></script>
+        <script src="assets/js/lightpick.js"></script>
+        <script src="assets/js/custom/apexcharts.js"></script>
+        <script src="assets/js/custom/echarts.js"></script>
+        <script src="assets/js/custom/custom.js"></script>
+    </body>
+</html>
